@@ -1,1 +1,4 @@
-
+etudiants.csv
+build/
+*.o
+*.exe
